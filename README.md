@@ -141,3 +141,9 @@
 - 模组：[Yes Steve Model](https://modrinth.com/mod/yes-steve-model)
 - 工具：Blockbench
 - 制作：AI 辅助（设定整理 / 建模 / 贴图 / 动画）
+
+## 版权与二创声明
+
+- 角色与原始设定来自《FX戦士くるみちゃん》，版权归原作者及出版方所有。
+- 本仓库的 Minecraft YSM 模型是基于该角色的**非商业二次创作**，按 CC BY-NC-SA 4.0 发布：署名—非商业性使用—相同方式共享。
+- 模型文件仅供个人在 Minecraft 中使用，不得用于商业用途；转载或再创作请保留本声明与许可。
